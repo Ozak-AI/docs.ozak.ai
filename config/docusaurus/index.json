@@ -52,11 +52,6 @@
             "_template": "internal"
           },
           {
-            "label": "How to Buy $OZ",
-            "to": "docs/guides/buy-oz.mdx",
-            "_template": "internal"
-          },
-          {
             "label": "Rewards & Ranks",
             "to": "docs/guides/rewards-and-ranks.mdx",
             "_template": "internal"

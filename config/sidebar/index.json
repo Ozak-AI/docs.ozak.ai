@@ -171,11 +171,6 @@
           "_template": "doc"
         },
         {
-          "document": "docs/guides/buy-oz.mdx",
-          "label": "How to Buy $OZ",
-          "_template": "doc"
-        },
-        {
           "document": "docs/guides/find-your-tokens.mdx",
           "label": "Can't Find Your $OZ",
           "_template": "doc"

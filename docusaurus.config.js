@@ -29,7 +29,7 @@ const getPath = (page) => {
 // trailing "index".
 //   docs/index.mdx           -> /
 //   docs/eon/index.mdx       -> /eon
-//   docs/guides/buy-oz.mdx   -> /guides/buy-oz
+//   docs/guides/referrals.mdx -> /guides/referrals
 const getDocRoute = (doc) => {
   const parts = doc.replace(/\.mdx?$/, "").split("/");
   if (parts[0] === "docs") parts.shift();
